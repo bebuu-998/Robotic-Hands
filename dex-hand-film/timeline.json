@@ -1,0 +1,23 @@
+{
+  "fps": 60,
+  "duration": 25.0,
+  "beats": {
+    "hook_explode": 0.25,
+    "labels_on": 0.90,
+    "explode_off_1": 4.20,
+    "core_open": 4.55,
+    "power_grip": 4.80,
+    "view_core": 6.80,
+    "tendons_on": 7.35,
+    "view_wrist": 10.20,
+    "seq_pinch": 13.40,
+    "view_knuckle": 13.80,
+    "xray_on": 16.80,
+    "view_actuators": 17.15,
+    "seq_spread": 17.50,
+    "view_hero_finale": 19.75,
+    "explode_finale": 20.05,
+    "reassemble": 22.85,
+    "end_lock": 23.85
+  }
+}
